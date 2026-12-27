@@ -22,7 +22,7 @@ I like the space where **business questions meet data, technology, and thoughtfu
 </td>
 <td width="40%" valign="middle">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AlyssaTifara&show_icons=true&hide_border=true&bg_color=15161c&title_color=d5ff42&text_color=f4f0e8&icon_color=ff5e9c&ring_color=7655ff&include_all_commits=true" width="100%" alt="GitHub stats"/>
+<img src="https://github-stats-extended.vercel.app/api?username=AlyssaTifara&show_icons=true&hide_border=true&bg_color=15161c&title_color=d5ff42&text_color=f4f0e8&icon_color=ff5e9c&ring_color=7655ff&include_all_commits=true" width="100%" alt="GitHub stats"/>
 
 </td>
 </tr>
@@ -148,8 +148,8 @@ Two different workflow problems: accreditation data and validation, plus a mobil
 ## THE GITHUB CORNER / LIVE SIGNALS
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlyssaTifara&layout=donut-vertical&hide_border=true&bg_color=15161c&title_color=d5ff42&text_color=f4f0e8&langs_count=6" height="220" alt="Most used languages"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AlyssaTifara&hide_border=true&background=15161c&ring=7655ff&fire=ff5e9c&currStreakLabel=d5ff42&sideLabels=f4f0e8&dates=aaa9b2&currStreakNum=f4f0e8&sideNums=f4f0e8" height="220" alt="Contribution streak"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AlyssaTifara&layout=donut-vertical&hide_border=true&bg_color=15161c&title_color=d5ff42&text_color=f4f0e8&langs_count=6" height="220" alt="Most used languages"/>
+  <img src="https://streak-stats.demolab.com/?user=AlyssaTifara&hide_border=true&background=15161c&ring=7655ff&fire=ff5e9c&currStreakLabel=d5ff42&sideLabels=f4f0e8&dates=aaa9b2&currStreakNum=f4f0e8&sideNums=f4f0e8" height="220" alt="Contribution streak"/>
 </div>
 
 <div align="center">
