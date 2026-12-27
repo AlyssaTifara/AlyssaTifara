@@ -2,7 +2,7 @@
 
 # ALYSSA TIFARA YUWONO
 
-### Data Analytics · Business Intelligence · Intelligent Systems
+### Business Information Systems · Data Analytics · Business Intelligence
 
 *Turning data into structured insights and practical solutions.*
 
@@ -14,19 +14,20 @@
 
 ---
 
-## 01 / PROFILE
+## 01 / ABOUT
 
-I'm a **Business Information Systems** student at **Politeknik Negeri Malang**, interested in turning business and operational data into useful insights, analytical tools, and data-driven solutions.
+I'm a Business Information Systems student at **Politeknik Negeri Malang**. I enjoy working with data, understanding operational problems, and developing practical solutions that support better decisions.
 
-My work sits at the intersection of:
+My interests include:
 
-- **Data Analytics & BI** — data preparation, exploration, KPI analysis, and dashboard development.
-- **Machine Learning** — experimenting with predictive models for practical decision-support problems.
-- **Application Development** — building web-based systems that support structured business workflows.
+- **Data Analytics & Business Intelligence** — data preparation, exploration, KPI analysis, and dashboard development.
+- **Machine Learning** — predictive modelling for real-world decision-support problems.
+- **Data Engineering & Warehousing** — organizing data into reliable, reusable structures.
+- **NLP & Text Processing** — exploring how unstructured text can become useful information.
 
-I value clear problem framing, reliable data, and solutions that are useful beyond the technical implementation.
+I value clear problem framing, reliable data, and honest interpretation of results.
 
-## 02 / SELECTED WORK
+## 02 / FEATURED PROJECTS
 
 <table>
 <tr>
@@ -35,23 +36,23 @@ I value clear problem framing, reliable data, and solutions that are useful beyo
 ### 🌽 Smart Farming Prediction
 **Undergraduate thesis · In progress**
 
-A decision-support concept for estimating laying-hen capacity from predicted maize productivity and the maize actually available for feed.
+A decision-support model to estimate laying-hen capacity based on predicted maize productivity and maize stock actually available for feed.
 
-**Focus:** Python · Machine Learning · Random Forest · XGBoost · Laravel
+**Tools:** Python · Pandas · Scikit-learn · Random Forest · XGBoost · Laravel
 
-[Explore thesis repository →](https://github.com/AlyssaTifara/SKRIPSI)
+[View thesis repository →](https://github.com/AlyssaTifara/SKRIPSI)
 
 </td>
 <td width="50%" valign="top">
 
-### 📊 Event Analytics Dashboard
-**M111 Ngalam Folding Bike**
+### 📊 M111 Event Analytics
+**Ngalam Folding Bike**
 
-An analytics case study combining 500+ participant records from multiple operational sources, with data standardization and KPI dashboard development.
+An operational dashboard case study using 500+ participant records from three inconsistent data sources. Includes data standardization and KPI reporting.
 
-**Focus:** Power BI · Power Query · Excel
+**Tools:** Power BI · Power Query · Excel
 
-[View project documentation →](https://github.com/AlyssaTifara/Porto/blob/main/data/projects.js)
+[View case study source →](https://github.com/AlyssaTifara/Porto/blob/main/data/projects.js)
 
 </td>
 </tr>
@@ -59,13 +60,13 @@ An analytics case study combining 500+ participant records from multiple operati
 <td width="50%" valign="top">
 
 ### ✈️ Airline Price Analysis
-**Market Entry Strategy · Analytics case study**
+**Market Entry Strategy**
 
-Exploration of domestic airline price data to identify route, segment, and seasonal patterns that can inform market-entry analysis.
+An exploratory analysis of domestic airline pricing data to understand route, airline-segment, and seasonal patterns for market-entry considerations.
 
-**Focus:** Python · Pandas · Power BI · Excel
+**Tools:** Python · Pandas · Power BI · Excel
 
-[View project documentation →](https://github.com/AlyssaTifara/Porto/blob/main/data/projects.js)
+[View case study source →](https://github.com/AlyssaTifara/Porto/blob/main/data/projects.js)
 
 </td>
 <td width="50%" valign="top">
@@ -73,28 +74,52 @@ Exploration of domestic airline price data to identify route, segment, and seaso
 ### 🧩 SiAkre — Accreditation Workflow
 **Collaborative academic project**
 
-A web-based workflow system designed to support accreditation processes, role-based validation, and data consolidation.
+A web-based workflow system for accreditation data consolidation, role-based validation, and document review.
 
-**Focus:** Laravel · PHP · Bootstrap · MySQL
+**Tools:** Laravel · PHP · Bootstrap · MySQL
 
-[View project repository →](https://github.com/alfinafriansyah/PBL_Akreditasi)
+[View collaborative repository →](https://github.com/alfinafriansyah/PBL_Akreditasi)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📱 Studify Mobile
+**Collaborative academic project**
+
+A class-scheduling application designed to centralize academic schedules and deliver important updates through notifications.
+
+**Tools:** Flutter · Laravel · MySQL · Firebase Cloud Messaging
+
+[View frontend repository →](https://github.com/zidnafaz/studify_frontend)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔎 More about my work
+
+Explore my portfolio repository for project descriptions, analytical case studies, and supporting materials.
+
+[Visit portfolio repository →](https://github.com/AlyssaTifara/Porto)
 
 </td>
 </tr>
 </table>
 
-## 03 / TECHNOLOGY
+## 03 / TOOLKIT
 
 **Analytics & Data**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111111)
+![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square&logo=microsoftpowerpoint&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-
-**Machine Learning & Development**
-
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+**Development**
+
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)
@@ -109,8 +134,6 @@ A web-based workflow system designed to support accreditation processes, role-ba
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=AlyssaTifara&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub profile statistics" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlyssaTifara&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
 
-<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=AlyssaTifara&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AlyssaTifara&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" />
 
 </div>
@@ -121,7 +144,7 @@ A web-based workflow system designed to support accreditation processes, role-ba
 
 **Open to learning, collaboration, internships, and meaningful data projects.**
 
-[LinkedIn](https://www.linkedin.com/in/alyssatifara/) · [Portfolio repository](https://github.com/AlyssaTifara/Porto) · [Email](mailto:tissaalyssa@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/alyssatifara/) · [Portfolio](https://github.com/AlyssaTifara/Porto) · [Email](mailto:tissaalyssa@gmail.com)
 
 <sub>Built with curiosity and a data-driven mindset.</sub>
 
