@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/hero.svg" alt="Alyssa Tifara — Data, Design and Technology" width="100%" />
   <br/>
-  <a href="https://www.linkedin.com/in/alyssatifara/"><img src="https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-2878ff?style=for-the-badge&labelColor=15161c" alt="LinkedIn"/></a>
+  <a href="https://linkedin.com/in/alyssatifara"><img src="https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-2878ff?style=for-the-badge&labelColor=15161c" alt="LinkedIn"/></a>
   <a href="mailto:tissaalyssa@gmail.com"><img src="https://img.shields.io/badge/SAY_HELLO-Email-ff5e9c?style=for-the-badge&labelColor=15161c" alt="Email"/></a>
   <a href="https://github.com/AlyssaTifara"><img src="https://img.shields.io/badge/EXPLORE-GitHub-d5ff42?style=for-the-badge&labelColor=15161c" alt="GitHub"/></a>
 </div>
@@ -167,7 +167,7 @@ Two different workflow problems: accreditation data and validation, plus a mobil
 
 *Currently learning, experimenting, and looking for meaningful problems to solve.*
 
-<a href="https://www.linkedin.com/in/alyssatifara/">LINKEDIN</a>　✳　<a href="https://github.com/AlyssaTifara/Porto">PORTFOLIO</a>　✳　<a href="mailto:tissaalyssa@gmail.com">EMAIL ME</a>
+<a href="https://linkedin.com/in/alyssatifara">LINKEDIN</a>　✳　<a href="https://github.com/AlyssaTifara/Porto">PORTFOLIO</a>　✳　<a href="mailto:tissaalyssa@gmail.com">EMAIL ME</a>
 
 <sub>DESIGNED IN DATA MODE · © ALYSSA TIFARA YUWONO</sub>
 
