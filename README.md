@@ -76,7 +76,7 @@ Turning 500+ participant records from three inconsistent sources into a standard
 <tr>
 <td width="50%" valign="top">
 
-<img src="assets/project-analytics.svg" width="100%" alt="Illustration for airline price analytics"/>
+<img src="assets/project-airline.svg" width="100%" alt="Illustration for airline price analytics"/>
 
 ### 03 — Airline Price Analysis
 <sub><b>MARKET ENTRY · CASE STUDY</b></sub>
