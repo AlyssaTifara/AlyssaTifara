@@ -1,169 +1,178 @@
+<!-- PROFILE DASHBOARD / SPOTIFY-WRAPPED INSPIRED -->
 <div align="center">
   <img src="assets/hero.svg" alt="Alyssa Tifara — Data, Design and Technology" width="100%" />
-  <br/>
+  <br/><br/>
   <a href="https://linkedin.com/in/alyssatifara"><img src="https://img.shields.io/badge/LET'S_CONNECT-LinkedIn-2878ff?style=for-the-badge&labelColor=15161c" alt="LinkedIn"/></a>
-  <a href="mailto:tissaalyssa@gmail.com"><img src="https://img.shields.io/badge/SAY_HELLO-Email-ff5e9c?style=for-the-badge&labelColor=15161c" alt="Email"/></a>
-  <a href="https://github.com/AlyssaTifara"><img src="https://img.shields.io/badge/EXPLORE-GitHub-d5ff42?style=for-the-badge&labelColor=15161c" alt="GitHub"/></a>
+  <a href="mailto:tissaalyssa@gmail.com"><img src="https://img.shields.io/badge-SAY_HELLO-Email-ff5e9c?style=for-the-badge&labelColor=15161c" alt="Email"/></a>
+  <a href="https://github.com/AlyssaTifara"><img src="https://img.shields.io/badge-EXPLORE-GitHub-d5ff42?style=for-the-badge&labelColor=15161c" alt="GitHub"/></a>
 </div>
 
 <br/>
 
 <table>
 <tr>
-<td width="60%" valign="middle">
+<td width="58%" valign="middle" bgcolor="#20212a">
 
-## NOT JUST DATA.  
-## **A BETTER WAY TO SEE IT.**
+<sub>✳ ABOUT THE HUMAN BEHIND THE DATA</sub>
+
+# NOT JUST DATA.
+# **A BETTER WAY TO SEE IT.**
 
 I'm **Alyssa Tifara**, a Business Information Systems student at Politeknik Negeri Malang.
 
-I like the space where **business questions meet data, technology, and thoughtful design** — from exploring messy datasets to shaping tools that make decisions clearer.
+I enjoy turning business questions into something clearer through **data, technology, and thoughtful design** — from exploring messy datasets to shaping tools that support better decisions.
 
 </td>
-<td width="40%" valign="middle">
+<td width="42%" valign="middle" bgcolor="#d5ff42">
 
-<img src="https://github-stats-extended.vercel.app/api?username=AlyssaTifara&show_icons=true&hide_border=true&bg_color=15161c&title_color=d5ff42&text_color=f4f0e8&icon_color=ff5e9c&ring_color=7655ff&include_all_commits=true" width="100%" alt="GitHub stats"/>
+<sub><b>YOUR GITHUB IN NUMBERS ↗</b></sub>
+
+<img src="https://github-stats-extended.vercel.app/api?username=AlyssaTifara&show_icons=true&hide_border=true&bg_color=d5ff42&title_color=15161c&text_color=15161c&icon_color=7655ff&ring_color=ff5e9c&include_all_commits=true" width="100%" alt="GitHub overview statistics"/>
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-
-| <sub>01 — ANALYZE</sub> | <sub>02 — UNDERSTAND</sub> | <sub>03 — BUILD</sub> |
-|:---:|:---:|:---:|
-| <img src="https://img.shields.io/badge/DATA-ff5e9c?style=flat-square" alt="Data"/> | <img src="https://img.shields.io/badge/INSIGHT-2878ff?style=flat-square" alt="Insight"/> | <img src="https://img.shields.io/badge/IMPACT-d5ff42?style=flat-square" alt="Impact"/> |
-
-</div>
-
----
-
-## THE WORK / SELECTED PROJECTS
-
-*Less buzzwords. More problems explored, things learned, and things built.*
+<br/>
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-<img src="assets/project-smartfarm.svg" width="100%" alt="Illustration for Smart Farming Prediction"/>
-
-### 01 — Smart Farming Prediction
-<sub><b>THESIS PROJECT · IN PROGRESS</b></sub>
-
-Predicting maize productivity and translating actual available maize stock into a practical estimate of laying-hen capacity.
-
-**Python · Pandas · Scikit-learn · Random Forest · XGBoost · Laravel**
-
-[OPEN PROJECT ↗](https://github.com/AlyssaTifara/SKRIPSI)
-
+<td align="center" bgcolor="#ff5e9c" width="33%">
+<sub><b>01 / ANALYZE</b></sub>
+<h2>DATA</h2>
+<sub>Find the signal.</sub>
 </td>
-<td width="50%" valign="top">
+<td align="center" bgcolor="#7655ff" width="34%">
+<sub><b>02 / UNDERSTAND</b></sub>
+<h2>INSIGHT</h2>
+<sub>Make meaning.</sub>
+</td>
+<td align="center" bgcolor="#d5ff42" width="33%">
+<sub><b>03 / BUILD</b></sub>
+<h2>IMPACT</h2>
+<sub>Move forward.</sub>
+</td>
+</tr>
+</table>
 
-<img src="assets/project-analytics.svg" width="100%" alt="Illustration for business analytics projects"/>
+---
 
-### 02 — M111 Event Analytics
-<sub><b>BUSINESS INTELLIGENCE · CASE STUDY</b></sub>
+## THE PROJECT PLAYLIST
+<sub>FOUR THINGS I'VE BEEN EXPLORING, BUILDING, AND LEARNING FROM.</sub>
 
+<table>
+<tr>
+<td width="50%" valign="top" bgcolor="#20212a">
+<img src="assets/project-smartfarm.svg" width="100%" alt="Smart farming prediction project artwork"/>
+<sub>01 / THESIS PROJECT · IN PROGRESS</sub>
+<h3>SMART FARMING PREDICTION</h3>
+Predicting maize productivity and translating available maize stock into an estimate of laying-hen capacity.
+
+<sub>PYTHON · PANDAS · SCIKIT-LEARN · LARAVEL</sub>
+
+<a href="https://github.com/AlyssaTifara/SKRIPSI"><b>OPEN PROJECT ↗</b></a>
+</td>
+<td width="50%" valign="top" bgcolor="#20212a">
+<img src="assets/project-analytics.svg" width="100%" alt="M111 event analytics project artwork"/>
+<sub>02 / BUSINESS INTELLIGENCE · CASE STUDY</sub>
+<h3>M111 EVENT ANALYTICS</h3>
 Turning 500+ participant records from three inconsistent sources into a standardized dataset and operational KPI dashboard.
 
-**Power BI · Power Query · Excel**
+<sub>POWER BI · POWER QUERY · EXCEL</sub>
 
-[EXPLORE CASE STUDY ↗](https://github.com/AlyssaTifara/Porto/blob/main/data/projects.js)
-
+<a href="https://github.com/AlyssaTifara/Porto/blob/main/data/projects.js"><b>EXPLORE CASE STUDY ↗</b></a>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-<img src="assets/project-airline.svg" width="100%" alt="Illustration for airline price analytics"/>
-
-### 03 — Airline Price Analysis
-<sub><b>MARKET ENTRY · CASE STUDY</b></sub>
-
+<td width="50%" valign="top" bgcolor="#20212a">
+<img src="assets/project-airline.svg" width="100%" alt="Airline price analysis project artwork"/>
+<sub>03 / MARKET ANALYSIS · CASE STUDY</sub>
+<h3>AIRLINE PRICE ANALYSIS</h3>
 Exploring domestic airline pricing, route patterns, airline segments, and seasonality to support market-entry thinking.
 
-**Python · Pandas · Power BI · Excel**
+<sub>PYTHON · PANDAS · POWER BI · EXCEL</sub>
 
-[EXPLORE CASE STUDY ↗](https://github.com/AlyssaTifara/Porto/blob/main/data/projects.js)
-
+<a href="https://github.com/AlyssaTifara/Porto/blob/main/data/projects.js"><b>EXPLORE CASE STUDY ↗</b></a>
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" bgcolor="#20212a">
+<img src="assets/project-systems.svg" width="100%" alt="SiAkre and Studify project artwork"/>
+<sub>04 / COLLABORATIVE BUILD</sub>
+<h3>SIAKRE & STUDIFY</h3>
+Two workflow problems: accreditation data and validation, plus a mobile class scheduler with notifications.
 
-<img src="assets/project-systems.svg" width="100%" alt="Illustration for collaborative workflow systems"/>
+<sub>LARAVEL · PHP · MYSQL · FLUTTER · FIREBASE</sub>
 
-### 04 — SiAkre & Studify
-<sub><b>COLLABORATIVE ACADEMIC PROJECTS</b></sub>
-
-Two different workflow problems: accreditation data and validation, plus a mobile class scheduler with notifications.
-
-**Laravel · PHP · MySQL · Flutter · Firebase**
-
-[SiAkre ↗](https://github.com/alfinafriansyah/PBL_Akreditasi) · [Studify ↗](https://github.com/zidnafaz/studify_frontend)
-
+<a href="https://github.com/alfinafriansyah/PBL_Akreditasi">SIAKRE ↗</a> · <a href="https://github.com/zidnafaz/studify_frontend">STUDIFY ↗</a>
 </td>
 </tr>
 </table>
 
 ---
 
-## MY TOOLBOX / CURRENTLY IN THE MIX
+## THE TOOLBOX
+<sub>TOOLS I USE TO TURN IDEAS INTO SOMETHING USEFUL.</sub>
 
 <table>
 <tr>
 <td width="33%" valign="top" bgcolor="#20212a">
-
-### <sub><font color="#d5ff42">01 / DATA</font></sub>
-
-<img src="https://skillicons.dev/icons?i=python,mysql&theme=dark" alt="Python and MySQL icons"/>
-
-**Python** · **Pandas** · **MySQL** · **Excel**
-
+<sub><b>01 / DATA</b></sub>
+<h3>Explore & prepare</h3>
+<img src="https://skillicons.dev/icons?i=python,mysql&theme=dark" alt="Python and MySQL"/>
+<br/><b>Python · Pandas · MySQL · Excel</b>
 </td>
 <td width="33%" valign="top" bgcolor="#20212a">
-
-### <sub><font color="#ff5e9c">02 / ANALYTICS</font></sub>
-
+<sub><b>02 / ANALYTICS</b></sub>
+<h3>Find the insight</h3>
 <img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111" alt="Power BI"/>
-
-**Power BI** · **Power Query** · **Scikit-learn**
-
+<br/><b>Power BI · Power Query · Scikit-learn</b>
 </td>
 <td width="33%" valign="top" bgcolor="#20212a">
-
-### <sub><font color="#8d76ff">03 / BUILD</font></sub>
-
+<sub><b>03 / BUILD</b></sub>
+<h3>Make it work</h3>
 <img src="https://skillicons.dev/icons?i=php,laravel,js,html,css,flutter&theme=dark" alt="Development technology icons"/>
-
-**PHP** · **Laravel** · **JavaScript** · **Flutter**
-
+<br/><b>PHP · Laravel · JavaScript · Flutter</b>
 </td>
 </tr>
 </table>
 
-<sub>Also curious about: Data Warehousing · NLP · Text Processing · AI for Business</sub>
+<sub>ALSO CURIOUS ABOUT: DATA WAREHOUSING · NLP · TEXT PROCESSING · AI FOR BUSINESS</sub>
 
 ---
 
-## THE GITHUB CORNER / LIVE SIGNALS
+## YOUR GITHUB WRAPPED
+<sub>A LITTLE SNAPSHOT OF WHAT'S HAPPENING IN MY REPOSITORIES.</sub>
 
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AlyssaTifara&layout=donut-vertical&hide_border=true&bg_color=15161c&title_color=d5ff42&text_color=f4f0e8&langs_count=6" height="220" alt="Most used languages"/>
-  <img src="https://streak-stats.demolab.com/?user=AlyssaTifara&hide_border=true&background=15161c&ring=7655ff&fire=ff5e9c&currStreakLabel=d5ff42&sideLabels=f4f0e8&dates=aaa9b2&currStreakNum=f4f0e8&sideNums=f4f0e8" height="220" alt="Contribution streak"/>
-</div>
+<table>
+<tr>
+<td width="50%" valign="top" bgcolor="#20212a">
+<sub><b>01 / LANGUAGE MIX</b></sub>
+<h3>What I build with</h3>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AlyssaTifara&layout=donut-vertical&hide_border=true&bg_color=20212a&title_color=d5ff42&text_color=f4f0e8&langs_count=6" width="100%" alt="Most used programming languages"/>
+</td>
+<td width="50%" valign="top" bgcolor="#20212a">
+<sub><b>02 / CONTRIBUTION STREAK</b></sub>
+<h3>Showing up, step by step</h3>
+<img src="https://streak-stats.demolab.com/?user=AlyssaTifara&hide_border=true&background=20212a&ring=7655ff&fire=ff5e9c&currStreakLabel=d5ff42&sideLabels=f4f0e8&dates=aaa9b2&currStreakNum=f4f0e8&sideNums=f4f0e8" width="100%" alt="GitHub contribution streak"/>
+</td>
+</tr>
+<tr>
+<td colspan="2" bgcolor="#20212a">
+<sub><b>03 / CONTRIBUTION ACTIVITY</b></sub>
+<h3>The bigger picture</h3>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AlyssaTifara&bg_color=20212a&color=f4f0e8&line=d5ff42&point=ff5e9c&area_color=7655ff&area=true&hide_border=true" width="100%" alt="GitHub contribution activity"/>
+</td>
+</tr>
+</table>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AlyssaTifara&bg_color=15161c&color=f4f0e8&line=d5ff42&point=ff5e9c&area_color=7655ff&area=true&hide_border=true" width="100%" alt="GitHub contribution activity"/>
-</div>
-
-<sub>Live cards are provided by external services and may occasionally be unavailable. Language distribution reflects GitHub's repository language data, not a proficiency ranking.</sub>
+<sub>NOTE: LIVE CARDS ARE POWERED BY EXTERNAL SERVICES. LANGUAGE SHARE IS BASED ON REPOSITORY CODE, NOT A MEASURE OF PROFICIENCY.</sub>
 
 ---
 
 <div align="center">
 
-### CURIOUS BY DEFAULT.  
-### **BUILDING WITH INTENTION.**
+<sub>✳ STILL CURIOUS. STILL BUILDING.</sub>
+
+# **BUILDING WITH INTENTION.**
 
 *Currently learning, experimenting, and looking for meaningful problems to solve.*
 
